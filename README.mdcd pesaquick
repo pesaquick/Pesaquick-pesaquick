@@ -1,0 +1,37 @@
+# Pesaquick-pesaquick# PesaQuick
+
+PesaQuick ni urubuga rworoshya uburyo bwo **kubitsa no kubikuza amafaranga**, kugenzura **balance**, kureba **transactions**, ndetse no gukora **referrals**.
+
+---
+
+## Ibikubiye muri PesaQuick
+
+### 👤 Abakiriya (Users)
+- Kureba Balance
+- Kureba Referrals
+- Transactions zose
+- Deposit
+- Withdrawals
+- Kwandikisha konti nshya
+
+### 🛠️ Admin
+- Users List
+- Transactions List
+- Approve / Reject Withdrawals
+- Guhindura nimero z’ishyurwa (payment numbers)
+- Kugenzura amakuru yose y’abakiriya
+
+---
+
+## ✨ Ibyiza bya PesaQuick
+- Vuba na vuba (Fast & Reliable)
+- Byizewe (Secure)
+- Interface isukuye kandi yoroshye gukoresha
+- Ifasha abakiriya kuvugana kuri **WhatsApp**: [0780851180](https://wa.me/250780851180)
+
+---
+
+## 🚀 Gutangira
+1. Kora clone y’iyi repo:
+   ```bash
+   git clone https://github.com/username/pesaquick.git
